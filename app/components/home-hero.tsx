@@ -8,11 +8,73 @@ const rightStats = [
   { value: "3326", label: "savings recommendations" },
 ];
 
+const months = ["Jan 23", "Apr 23", "Jul 23", "Oct 23", "Jan 24", "Apr 24", "Jul 24", "Oct 24"];
+const bars = [
+  [22, 8, 5],
+  [30, 10, 6],
+  [26, 9, 7],
+  [34, 12, 6],
+  [40, 14, 8],
+  [36, 12, 7],
+  [30, 10, 6],
+  [28, 9, 6],
+];
+const series = [
+  { name: "Production", color: "#1d4ed8" },
+  { name: "Staging", color: "#0ea5e9" },
+  { name: "Batch", color: "#f59e0b" },
+];
+
 function StatTile({ value, label }: { value: string; label: string }) {
   return (
     <div className="rounded-xl border border-slate-200 bg-white px-5 py-4 text-center shadow-sm">
       <p className="text-2xl font-semibold tabular-nums text-slate-900">{value}</p>
       <p className="mt-1 text-xs text-slate-500">{label}</p>
+    </div>
+  );
+}
+
+function ClusterCostDashboard() {
+  return (
+    <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+      <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3">
+        <p className="text-sm font-semibold text-slate-900">Cluster cost dashboard</p>
+        <span className="rounded-md border border-slate-200 px-2.5 py-1 text-xs text-slate-500">
+          Monthly
+        </span>
+      </div>
+      <div className="px-5 py-4">
+        <div className="flex h-40 items-end gap-3" role="img" aria-label="Stacked bar chart of monthly Kubernetes spend by cluster">
+          {bars.map((bar, i) => {
+            const total = bar.reduce((a, b) => a + b, 0);
+            return (
+              <div key={i} className="flex h-full flex-1 flex-col justify-end gap-0.5">
+                {bar.map((seg, j) => (
+                  <div
+                    key={j}
+                    style={{ height: `${(seg / 54) * 100}%`, backgroundColor: series[j].color }}
+                    className="w-full rounded-sm"
+                  />
+                ))}
+                <span className="sr-only">{`$${total}M`}</span>
+              </div>
+            );
+          })}
+        </div>
+        <div className="mt-2 flex justify-between text-[10px] tabular-nums text-slate-400">
+          {months.map((m) => (
+            <span key={m}>{m}</span>
+          ))}
+        </div>
+        <div className="mt-3 flex flex-wrap items-center gap-4 border-t border-slate-100 pt-3">
+          {series.map((s) => (
+            <span key={s.name} className="inline-flex items-center gap-1.5 text-xs text-slate-600">
+              <span className="h-2 w-2 rounded-sm" style={{ backgroundColor: s.color }} aria-hidden />
+              {s.name}
+            </span>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
@@ -37,7 +99,7 @@ export default function HomeHero() {
               type="button"
               data-open-quote="Free cluster audit"
               data-quote-mode="quote"
-              className="inline-flex items-center justify-center rounded-lg bg-[var(--color-primary)] px-6 py-3 text-sm font-semibold text-[var(--color-accent-contrast)] transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2"
+              className="inline-flex items-center justify-center rounded-lg bg-[#1d4ed8] px-6 py-3 text-sm font-semibold text-[var(--primary-foreground)] transition-colors hover:bg-[#1e40af] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] focus-visible:ring-offset-2"
             >
               Start a free cluster audit
             </button>
@@ -50,15 +112,7 @@ export default function HomeHero() {
               ))}
             </div>
 
-            <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-              <img
-                src="/assets/images/home__hero__background.webp"
-                alt="Cluster cost dashboard showing monthly Kubernetes spend by cluster"
-                loading="eager"
-                decoding="sync"
-                className="aspect-[16/10] w-full object-cover"
-              />
-            </div>
+            <ClusterCostDashboard />
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-1">
               {rightStats.map((s) => (

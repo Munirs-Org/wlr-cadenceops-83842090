@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { siteConfig } from "../../site-config";
 
 type FooterLink = { label: string; href: string };
 type FooterColumn = { title: string; links: FooterLink[] };
@@ -31,9 +30,6 @@ const columns: FooterColumn[] = [
 ];
 
 export default function SiteFooter() {
-  const contact = siteConfig.footer?.contact ?? null;
-  const logoSrc = siteConfig.footer?.logoImageSrc || "/assets/brand/logo.png";
-
   return (
     <footer className="w-full border-t border-[#cbd5e1] bg-[#f1f5f9]">
       <div className="mx-auto w-full max-w-6xl px-6 py-14 sm:px-8">
@@ -46,7 +42,7 @@ export default function SiteFooter() {
               aria-label="CadenceOps home"
             >
               <img
-                src={logoSrc}
+                src="/assets/brand/logo.png"
                 alt="CadenceOps"
                 loading="eager"
                 decoding="sync"
@@ -54,26 +50,19 @@ export default function SiteFooter() {
               />
               <span className="sr-only">CadenceOps</span>
             </Link>
-            {contact?.phone ? (
-              <p className="mt-4 text-sm text-[#0f172a]">
-                <a
-                  href={`tel:${contact.phone.replace(/[^+\d]/g, "")}`}
-                  className="tabular-nums hover:text-[#1d4ed8]"
-                >
-                  {contact.phone}
-                </a>
-              </p>
-            ) : null}
-            {contact?.email ? (
-              <p className="mt-1 text-sm text-[#0f172a]">
-                <a
-                  href={`mailto:${contact.email}`}
-                  className="hover:text-[#1d4ed8]"
-                >
-                  {contact.email}
-                </a>
-              </p>
-            ) : null}
+            <p className="mt-4 text-sm text-[#0f172a]">
+              <a
+                href="tel:+14155550194"
+                className="tabular-nums hover:text-[#1d4ed8]"
+              >
+                +1 (415) 555-0194
+              </a>
+            </p>
+            <p className="mt-1 text-sm text-[#0f172a]">
+              <a href="mailto:hello@cadenceops.io" className="hover:text-[#1d4ed8]">
+                hello@cadenceops.io
+              </a>
+            </p>
           </div>
 
           {/* Link columns */}
