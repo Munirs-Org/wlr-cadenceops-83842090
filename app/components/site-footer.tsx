@@ -40,7 +40,11 @@ export default function SiteFooter() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand block */}
           <div className="lg:col-span-5">
-            <Link href="/" className="inline-flex items-center" aria-label="CadenceOps home">
+            <Link
+              href="/"
+              className="inline-flex items-center"
+              aria-label="CadenceOps home"
+            >
               <img
                 src={logoSrc}
                 alt="CadenceOps"
@@ -52,14 +56,20 @@ export default function SiteFooter() {
             </Link>
             {contact?.phone ? (
               <p className="mt-4 text-sm text-[#0f172a]">
-                <a href={`tel:${contact.phone.replace(/[^+\d]/g, "")}`} className="hover:text-[#1d4ed8]">
+                <a
+                  href={`tel:${contact.phone.replace(/[^+\d]/g, "")}`}
+                  className="tabular-nums hover:text-[#1d4ed8]"
+                >
                   {contact.phone}
                 </a>
               </p>
             ) : null}
             {contact?.email ? (
               <p className="mt-1 text-sm text-[#0f172a]">
-                <a href={`mailto:${contact.email}`} className="hover:text-[#1d4ed8]">
+                <a
+                  href={`mailto:${contact.email}`}
+                  className="hover:text-[#1d4ed8]"
+                >
                   {contact.email}
                 </a>
               </p>
@@ -69,7 +79,9 @@ export default function SiteFooter() {
           {/* Link columns */}
           {columns.map((col) => (
             <nav key={col.title} aria-label={col.title} className="lg:col-span-2">
-              <h2 className="text-sm font-semibold text-[#0f172a]">{col.title}</h2>
+              <h2 className="text-sm font-semibold text-[#0f172a]">
+                {col.title}
+              </h2>
               <ul className="mt-4 space-y-3">
                 {col.links.map((link) => (
                   <li key={link.href}>

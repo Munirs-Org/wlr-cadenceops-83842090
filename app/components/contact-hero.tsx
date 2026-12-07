@@ -15,17 +15,23 @@ export default function ContactHero() {
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-slate-500">
             Contact CadenceOps
           </p>
-          <h1 className="text-4xl font-semibold tracking-tight text-slate-900 md:text-6xl">
-            Contact CadenceOps
+          <h1
+            className="text-4xl font-semibold tracking-[-0.02em] text-slate-900 md:text-6xl"
+            style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+          >
+            Talk to an engineer
           </h1>
-          <p className="mx-auto max-w-xl text-base text-slate-600 md:text-lg">
+          <p
+            className="mx-auto max-w-xl text-base text-slate-600 md:text-lg"
+            style={{ fontFamily: "'DM Sans', sans-serif" }}
+          >
             Talk to a platform engineer about Kubernetes cost visibility,
             rightsizing, and FinOps governance across EKS, GKE, and AKS.
           </p>
           <div className="flex justify-center">
             <button
               type="button"
-              data-open-quote="Technical architecture demo"
+              data-open-quote="Book a technical architecture demo"
               data-quote-mode="demo"
               className="rounded-lg bg-[#1d4ed8] px-6 py-3 text-sm font-semibold text-[var(--primary-foreground)] transition hover:bg-[#1e40af] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] focus-visible:ring-offset-2"
             >
@@ -47,7 +53,12 @@ export default function ContactHero() {
             ))}
             <li className="flex items-center gap-2 text-sm text-slate-600">
               <Check aria-hidden="true" className="h-4 w-4 text-[#1d4ed8]" />
-              +1 (415) 555-0194
+              <a
+                href="tel:+14155550194"
+                className="tabular-nums hover:text-[#1d4ed8]"
+              >
+                +1 (415) 555-0194
+              </a>
             </li>
           </ul>
         </div>
