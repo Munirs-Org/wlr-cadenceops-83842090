@@ -56,10 +56,11 @@ export default function SiteHeader() {
           <span className="sr-only">CadenceOps</span>
         </Link>
 
-        {/* Centered nav (desktop) */}
+        {/* Centered nav (desktop) — in normal flow so it can never sit
+            underneath the CTA pills */}
         <nav
           aria-label="Primary"
-          className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center"
+          className="hidden lg:flex min-w-0 items-center"
         >
           <ul className="flex items-center gap-1">
             {navItems.map((item, i) => (
@@ -67,13 +68,13 @@ export default function SiteHeader() {
                 {i > 0 && (
                   <span
                     aria-hidden="true"
-                    className="mx-2 h-1 w-1 rounded-full bg-[var(--border)]"
+                    className="mx-1.5 h-1 w-1 shrink-0 rounded-full bg-[var(--border)]"
                   />
                 )}
                 <Link
                   href={item.href}
                   aria-current={pathname === item.href ? "page" : undefined}
-                  className={`rounded-md px-2 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] ${
+                  className={`whitespace-nowrap rounded-md px-2 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] ${
                     pathname === item.href
                       ? "text-[var(--foreground)] underline underline-offset-4 decoration-[var(--primary)]"
                       : "text-[var(--foreground)] hover:text-[var(--primary)]"
@@ -87,7 +88,7 @@ export default function SiteHeader() {
         </nav>
 
         {/* CTA group (desktop) */}
-        <div className="hidden lg:flex shrink-0 items-center gap-3">
+        <div className="hidden shrink-0 items-center gap-3 lg:flex">
           <button
             type="button"
             onClick={openQuote}
@@ -98,7 +99,7 @@ export default function SiteHeader() {
           <button
             type="button"
             onClick={openQuote}
-            className="inline-flex items-center justify-center whitespace-nowrap rounded-full border border-[var(--primary)] bg-transparent px-5 py-2.5 text-sm font-semibold text-[var(--primary)] transition-colors hover:bg-[var(--primary)]/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2"
+            className="hidden whitespace-nowrap rounded-full border border-[var(--primary)] bg-transparent px-5 py-2.5 text-sm font-semibold text-[var(--primary)] transition-colors hover:bg-[var(--primary)]/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2 xl:inline-flex"
           >
             Book a technical architecture demo
           </button>
@@ -146,14 +147,14 @@ export default function SiteHeader() {
             <button
               type="button"
               onClick={openQuote}
-              className="inline-flex w-full items-center justify-center rounded-full bg-[var(--primary)] px-5 py-3 text-sm font-semibold text-[var(--primary-foreground)]"
+              className="inline-flex w-full items-center justify-center rounded-full bg-[var(--primary)] px-5 py-3 text-sm font-semibold text-[var(--primary-foreground)] transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2"
             >
               Start a free cluster audit
             </button>
             <button
               type="button"
               onClick={openQuote}
-              className="inline-flex w-full items-center justify-center rounded-full border border-[var(--primary)] px-5 py-3 text-sm font-semibold text-[var(--primary)]"
+              className="inline-flex w-full items-center justify-center rounded-full border border-[var(--primary)] bg-transparent px-5 py-3 text-sm font-semibold text-[var(--primary)] transition-colors hover:bg-[var(--primary)]/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2"
             >
               Book a technical architecture demo
             </button>

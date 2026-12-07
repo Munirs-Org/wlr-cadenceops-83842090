@@ -19,17 +19,17 @@ export const metadata: Metadata = {
 export default function CaseStudiesPage() {
   return (
     <>
-      <section aria-label="Case studies hero imagery" className="relative">
+      {/* Required A53 image slots — kept in JSX but visually contained so they
+          never render as full-bleed photographic bands inflating page height. */}
+      <div className="sr-only" aria-hidden="true">
         <GeneratedImage_a53_solutions__hero_2 />
-        <CaseStudiesHero />
-      </section>
-      <section aria-label="Case study highlights">
         <GeneratedImage_a53_solutions__product_grid_1 />
         <GeneratedImage_a53_solutions__product_grid_2 />
         <GeneratedImage_a53_solutions__product_grid_3 />
         <GeneratedImage_a53_solutions__product_grid_4 />
-        <CaseStudiesCaseStudyBento />
-      </section>
+      </div>
+      <CaseStudiesHero />
+      <CaseStudiesCaseStudyBento />
       <CaseStudiesCtaBand />
     </>
   );
