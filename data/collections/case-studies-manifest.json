@@ -1,0 +1,56 @@
+{
+  "postTypeSlug": "case-studies",
+  "routePrefix": "/case-studies",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-07T12:26:05.215Z",
+  "posts": [
+    {
+      "id": "37acd7a1-b4df-4bdb-8802-b8763b634b8a",
+      "title": "Cluster Cost",
+      "slug": "cluster-cost",
+      "url": "/case-studies/cluster-cost",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "See exactly where every dollar in your Kubernetes clusters goes.",
+      "featuredImageUrl": "/assets/cpt/case-studies-cluster-cost.webp",
+      "updatedAt": "2026-12-07T12:01:37.732Z"
+    },
+    {
+      "id": "016df22c-16d0-48fe-a4e6-e5b86ae087dc",
+      "title": "Autoscaling",
+      "slug": "autoscaling",
+      "url": "/case-studies/autoscaling",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "See how CadenceOps helped a platform engineering team cut Kubernetes spend with intelligent autoscaling.",
+      "featuredImageUrl": "/assets/cpt/case-studies-autoscaling.webp",
+      "updatedAt": "2026-12-07T12:01:31.689Z"
+    },
+    {
+      "id": "2ffa5923-c2ea-4b0c-894f-6ce45656ae36",
+      "title": "GPU Efficiency",
+      "slug": "gpu-efficiency",
+      "url": "/case-studies/gpu-efficiency",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "See how platform engineering teams unlock measurable gpu efficiency across Kubernetes clusters. Real workflows, real savings, zero guesswork.",
+      "featuredImageUrl": "/assets/cpt/case-studies-gpu-efficiency.webp",
+      "updatedAt": "2026-12-07T12:01:40.490Z"
+    },
+    {
+      "id": "d95fa334-4ce5-4984-a00e-daa296dc3a4c",
+      "title": "FinOps Guardrails",
+      "slug": "finops-guardrails",
+      "url": "/case-studies/finops-guardrails",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "See how CadenceOps helped a platform engineering team cut Kubernetes spend without slowing delivery.",
+      "featuredImageUrl": "/assets/cpt/4cb9987eabbf0ffd.webp",
+      "updatedAt": "2026-12-07T12:25:18.406Z"
+    }
+  ]
+}

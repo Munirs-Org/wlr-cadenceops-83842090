@@ -1,0 +1,169 @@
+{
+  "id": "016df22c-16d0-48fe-a4e6-e5b86ae087dc",
+  "title": "Autoscaling",
+  "slug": "autoscaling",
+  "primaryKeyword": "autoscaling",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Make Autoscaling Work for You?",
+      "buttonLink": "/contact?service=Autoscaling",
+      "buttonText": "Request a Quote",
+      "description": "Talk with CadenceOps about dependable autoscaling, rightsizing, and FinOps governance for your Kubernetes environment. Request a quote or connect with our team online today."
+    },
+    "faqs": [
+      {
+        "answer": "Most CadenceOps autoscaling engagements deliver initial visibility and rightsizing wins within the first few weeks, with full policy rollout and governance typically completed within one to two months depending on cluster complexity.",
+        "question": "How long does an autoscaling engagement take?"
+      },
+      {
+        "answer": "The engagement covers automated Kubernetes cost visibility, container rightsizing, workload autoscaling policy design, GPU and spot instance orchestration, and FinOps governance practices for your platform engineering team.",
+        "question": "What does the autoscaling service include?"
+      },
+      {
+        "answer": "Come prepared with access to your Kubernetes clusters, cloud billing data, and a list of priority workloads. Our team handles the analysis, tooling, and implementation from there.",
+        "question": "How should we prepare before starting?"
+      },
+      {
+        "answer": "Connect with our team online through our contact page. We will schedule a consultation, review your current cloud spend, and scope an autoscaling plan with clear options.",
+        "question": "How do we get started with CadenceOps?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Autoscaling",
+      "ctaText": "Request a Quote",
+      "headline": "Autoscaling",
+      "subheadline": "See how CadenceOps helped a platform engineering team cut Kubernetes spend with intelligent autoscaling. Real workloads, measurable savings, and governance that lasts."
+    },
+    "phone": "+1 (415) 555-0194",
+    "slots": {
+      "quote": "CadenceOps turned our autoscaling from a guess into a system. Our clusters scale with demand, and our cloud bill finally reflects reality.",
+      "results": "The team achieved sustained reductions in monthly Kubernetes spend, right-sized workloads with confidence, and gained continuous autoscaling governance across every cluster.",
+      "solution": "CadenceOps deployed automated cost visibility, container rightsizing, and workload autoscaling policies, then layered in GPU and spot instance orchestration governed by FinOps best practices.",
+      "challenge": "Static resource requests, no horizontal pod autoscaling policies, and limited cost visibility meant the team consistently paid for capacity it never used, while FinOps had no shared source of truth.",
+      "clientContext": "A growth-stage platform engineering team running production Kubernetes clusters faced unpredictable cloud bills from overprovisioned workloads and idle GPU capacity.",
+      "caseStudyTitle": "Autoscaling in Action: Cutting Kubernetes Spend Without Sacrificing Performance",
+      "quoteAttribution": "Platform Engineering Lead, CadenceOps Client"
+    },
+    "excerpt": "See how CadenceOps helped a platform engineering team cut Kubernetes spend with intelligent autoscaling. Real workloads, measurable savings, and governance that",
+    "process": {
+      "steps": [
+        {
+          "title": "Discovery & Cost Audit",
+          "stepNumber": 1,
+          "description": "We connect with your team, review cluster usage data, and identify where overprovisioning and idle capacity drive waste."
+        },
+        {
+          "title": "Autoscaling Implementation",
+          "stepNumber": 2,
+          "description": "Our engineers deploy rightsizing recommendations, autoscaling policies, and GPU and spot orchestration tailored to your workloads."
+        },
+        {
+          "title": "Ongoing FinOps Governance",
+          "stepNumber": 3,
+          "description": "We hand over dashboards, alerts, and governance practices so savings compound and your team stays in control."
+        }
+      ],
+      "headline": "How Our Autoscaling Engagement Works"
+    },
+    "features": [
+      {
+        "title": "Automated Cost Visibility",
+        "description": "Per-namespace and per-workload Kubernetes cost allocation so every team sees exactly what its workloads spend."
+      },
+      {
+        "title": "Container Rightsizing",
+        "description": "Data-driven CPU and memory request recommendations that eliminate overprovisioning without risking performance."
+      },
+      {
+        "title": "Workload Autoscaling",
+        "description": "HPA and cluster autoscaler policies tuned to real traffic patterns so capacity follows demand automatically."
+      },
+      {
+        "title": "GPU & Spot Orchestration",
+        "description": "Intelligent scheduling of GPU workloads and spot instances to capture major savings with built-in resilience."
+      }
+    ],
+    "overview": [
+      "This autoscaling case study walks through how CadenceOps helped a platform engineering team bring runaway Kubernetes costs under control. You will see the starting point, the autoscaling and rightsizing strategy we applied, and the measurable reduction in cloud spend achieved across clusters.",
+      "Written for engineering leaders and FinOps practitioners, this guide shows what dependable autoscaling looks like in practice. Expect clear scope details, concrete outcomes, and a straightforward path to request a quote or connect with our team online."
+    ],
+    "featuredImageUrl": "/assets/cpt/case-studies-autoscaling.webp",
+    "imagePromptVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/case-studies-autoscaling.webp",
+  "seoMetadata": {
+    "h1": "Autoscaling",
+    "firstH2": "Explore Autoscaling",
+    "schemas": [
+      {
+        "url": "https://wlr-cadenceops-83842090.vercel.app/case-studies/autoscaling",
+        "name": "Autoscaling",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "CadenceOps",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (415) 555-0194"
+        },
+        "description": "Discover autoscaling with CadenceOps. Delivering dependable quality, expert service, and client options. Connect with our team online today.",
+        "serviceType": "autoscaling"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an autoscaling engagement take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most CadenceOps autoscaling engagements deliver initial visibility and rightsizing wins within the first few weeks, with full policy rollout and governance typically completed within one to two months depending on cluster complexity.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What does the autoscaling service include?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The engagement covers automated Kubernetes cost visibility, container rightsizing, workload autoscaling policy design, GPU and spot instance orchestration, and FinOps governance practices for your platform engineering team.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should we prepare before starting?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Come prepared with access to your Kubernetes clusters, cloud billing data, and a list of priority workloads. Our team handles the analysis, tooling, and implementation from there.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do we get started with CadenceOps?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Connect with our team online through our contact page. We will schedule a consultation, review your current cloud spend, and scope an autoscaling plan with clear options.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cadenceops-83842090.vercel.app",
+        "name": "CadenceOps",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (415) 555-0194",
+        "description": "Discover autoscaling with CadenceOps. Delivering dependable quality, expert service, and client options. Connect with our team online today."
+      }
+    ],
+    "metaTitle": "Autoscaling | CadenceOps Official Guide Overview | C...",
+    "keywordDensity": 4.22,
+    "primaryKeyword": "autoscaling",
+    "metaDescription": "Discover autoscaling with CadenceOps. Delivering dependable quality, expert service, and client options. Connect with our team online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-07T12:01:31.689Z"
+}
