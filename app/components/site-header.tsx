@@ -74,20 +74,14 @@ export default function SiteHeader() {
         <div className="flex shrink-0 items-center gap-3">
           <button
             type="button"
-            onClick={() =>
-              openQuote("Start a free cluster audit")
-            }
-            className="hidden shrink-0 whitespace-nowrap rounded-lg bg-[var(--color-primary)] px-5 py-2.5 text-sm font-semibold text-[var(--color-accent-contrast)] transition-colors hover:bg-[#1a45c2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)] md:inline-flex"
+            onClick={() => openQuote("Start a free cluster audit")}
+            className="hidden shrink-0 whitespace-nowrap rounded-lg bg-[#1d4ed8] px-5 py-2.5 text-sm font-semibold text-[var(--primary-foreground)] transition-colors hover:bg-[#1a45c2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)] md:inline-flex"
           >
             Start a free cluster audit
           </button>
           <button
             type="button"
-            onClick={() =>
-              openQuote(
-                "Book a technical architecture demo"
-              )
-            }
+            onClick={() => openQuote("Book a technical architecture demo")}
             className="hidden shrink-0 whitespace-nowrap rounded-lg border border-[var(--color-primary)] px-5 py-2.5 text-sm font-semibold text-[var(--color-primary)] transition-colors hover:bg-[var(--color-surface)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)] xl:inline-flex"
           >
             Book a technical architecture demo
@@ -142,7 +136,7 @@ export default function SiteHeader() {
                 setDrawerOpen(false);
                 openQuote("Start a free cluster audit");
               }}
-              className="mt-2 w-full whitespace-nowrap rounded-lg bg-[var(--color-primary)] px-5 py-3 text-sm font-semibold text-[var(--color-accent-contrast)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)]"
+              className="mt-2 w-full whitespace-nowrap rounded-lg bg-[#1d4ed8] px-5 py-3 text-base font-semibold text-[var(--primary-foreground)] transition-colors hover:bg-[#1a45c2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)]"
             >
               Start a free cluster audit
             </button>

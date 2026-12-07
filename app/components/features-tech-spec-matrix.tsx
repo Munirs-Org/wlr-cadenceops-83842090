@@ -1,48 +1,37 @@
-import Link from "next/link";
-
-const columns: { title: string; items: string[] }[] = [
+const columns = [
   {
-    title: "Technical Specifications",
-    items: [
-      "AWS (EKS)",
-      "Google Cloud (GKE)",
-      "Microsoft Azure (AKS)",
-      "On-premises Kubernetes",
-      "Helm, kubectl, API",
+    title: "Technical specifications",
+    groups: [
+      ["Cloud Service Providers"],
+      ["On-premises Kubernetes"],
     ],
   },
   {
-    title: "Supported Providers",
-    items: [
-      "Cluster",
-      "Namespace",
-      "Deployment",
-      "StatefulSet",
-      "Label",
-      "Pod",
-      "Container",
+    title: "Supported providers",
+    groups: [
+      ["AWS (EKS)", "Google Cloud (GKE)", "Microsoft Azure (AKS)"],
+      ["API", "Helm", "kubectl"],
     ],
   },
   {
-    title: "Integration Points",
-    items: [
-      "Datadog",
-      "Prometheus",
-      "Grafana",
-      "PagerDuty",
-      "Slack",
-      "Splunk",
+    title: "Integration points",
+    groups: [
+      [
+        "Cluster",
+        "Namespace",
+        "Deployment",
+        "StatefulSet",
+        "Label",
+        "Pod",
+        "Container",
+      ],
     ],
   },
   {
-    title: "Attribution Granularity",
-    items: [
-      "Resource",
-      "CPU",
-      "Memory",
-      "Storage",
-      "Network",
-      "GPU",
+    title: "Attribution granularity",
+    groups: [
+      ["Resource", "CPU", "Memory", "Storage", "Network", "GPU"],
+      ["Datadog", "Prometheus", "Grafana", "PagerDuty", "Slack", "Splunk"],
     ],
   },
 ];
@@ -50,55 +39,58 @@ const columns: { title: string; items: string[] }[] = [
 export default function FeaturesTechSpecMatrix() {
   return (
     <section
-      id="technical-specifications"
-      aria-labelledby="tech-spec-heading"
-      className="wlr-bg-editorial-rules bg-[var(--surface-alt)] py-20 md:py-28"
+      id="features-tech-spec-matrix"
+      aria-labelledby="features-tech-spec-matrix-heading"
+      className="bg-[#f8fafc] py-20 md:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 md:px-12">
-        <p className="text-xs font-mono uppercase tracking-[0.2em] text-slate-500">
-          Under the hood
-        </p>
-        <h2
-          id="tech-spec-heading"
-          className="mt-3 text-2xl font-semibold tracking-tight text-[#0f172a] md:text-3xl"
-        >
-          Technical specifications
-        </h2>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-700">
-          Providers, integration points, and attribution granularity supported
-          by CadenceOps.
-        </p>
+        <div className="max-w-2xl">
+          <p className="text-xs font-mono uppercase tracking-[0.2em] text-slate-500">
+            Under the hood
+          </p>
+          <h2
+            id="features-tech-spec-matrix-heading"
+            className="mt-3 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl"
+          >
+            Technical specifications
+          </h2>
+          <p className="mt-4 text-base leading-relaxed text-slate-600">
+            Providers, integration points, and attribution granularity
+            supported by CadenceOps.
+          </p>
+        </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-4 md:gap-8">
+        <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {columns.map((col) => (
-            <div
-              key={col.title}
-              className="border-t border-[var(--border)] pt-6"
-            >
-              <h3 className="text-xs font-mono uppercase tracking-[0.2em] text-slate-500">
+            <div key={col.title} className="min-w-0 border-t border-[#e2e8f0] pt-6">
+              <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-900">
                 {col.title}
               </h3>
-              <ul className="mt-4 space-y-2">
-                {col.items.map((item) => (
-                  <li
-                    key={item}
-                    className="text-sm leading-relaxed text-slate-700"
-                  >
-                    {item}
-                  </li>
+              <div className="mt-4 space-y-6">
+                {col.groups.map((group, gi) => (
+                  <ul key={gi} className="space-y-2">
+                    {group.map((item) => (
+                      <li
+                        key={item}
+                        className="text-sm leading-relaxed text-slate-600"
+                      >
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
                 ))}
-              </ul>
+              </div>
             </div>
           ))}
         </div>
 
         <div className="mt-12">
-          <Link
+          <a
             href="/faq"
-            className="inline-flex items-center justify-center whitespace-nowrap rounded-[8px] bg-[var(--primary)] px-6 py-3 text-sm font-medium text-[var(--primary-foreground)] transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]"
+            className="inline-flex items-center justify-center whitespace-nowrap rounded-lg bg-[#1d4ed8] px-6 py-3 text-sm font-semibold text-[var(--primary-foreground)] transition-colors hover:bg-[#1a45c2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] focus-visible:ring-offset-2"
           >
             Read the FAQ
-          </Link>
+          </a>
         </div>
       </div>
     </section>
