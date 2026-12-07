@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-07T17:10:58.004Z",
+  "posts": [
+    {
+      "id": "4bd66609-6bb0-49ce-97a9-1b18aa07173e",
+      "title": "How to Cut Kubernetes FinOps Waste?",
+      "slug": "how-to-cut-kubernetes-finops-waste",
+      "url": "/blog/how-to-cut-kubernetes-finops-waste",
+      "categorySlug": "finops-guardrails",
+      "categoryName": "FinOps Guardrails",
+      "tags": [],
+      "excerpt": "Cut Kubernetes FinOps waste by pairing cost visibility with rightsizing, autoscaling, spot orchestration, and enforceable governance guardrails.",
+      "featuredImageUrl": "/assets/cpt/blog-how-to-cut-kubernetes-finops-waste.webp",
+      "updatedAt": "2026-12-07T12:25:40.497Z"
+    },
+    {
+      "id": "7c789f70-6ed1-43ed-8136-538313d04e17",
+      "title": "Kubernetes FinOps Implementation Checklist",
+      "slug": "kubernetes-finops-implementation-checklist",
+      "url": "/blog/kubernetes-finops-implementation-checklist",
+      "categorySlug": "finops-guardrails",
+      "categoryName": "FinOps Guardrails",
+      "tags": [],
+      "excerpt": "A practical kubernetes finops implementation checklist covering cost visibility, rightsizing, autoscaling, GPU and spot strategy, and governance.",
+      "featuredImageUrl": "/assets/cpt/blog-kubernetes-finops-implementation-checklist.webp",
+      "updatedAt": "2026-12-07T12:25:52.769Z"
+    },
+    {
+      "id": "1c34a8b2-a2ba-41ee-aab8-1dd9457650a1",
+      "title": "5 Metrics for Cluster Cost",
+      "slug": "5-metrics-for-cluster-cost",
+      "url": "/blog/5-metrics-for-cluster-cost",
+      "categorySlug": "cluster-cost",
+      "categoryName": "Cluster Cost",
+      "tags": [],
+      "excerpt": "Tracking 5 metrics for cluster cost gives platform teams a clear, repeatable way to control Kubernetes spend without slowing delivery.",
+      "featuredImageUrl": "/assets/cpt/blog-5-metrics-for-cluster-cost.webp",
+      "updatedAt": "2026-12-07T12:25:59.091Z"
+    },
+    {
+      "id": "74749531-fdee-41d1-8cc0-e32e7c27e6ff",
+      "title": "How Cluster Cost Reduces Operational Spend",
+      "slug": "how-cluster-cost-reduces-operational-spend",
+      "url": "/blog/how-cluster-cost-reduces-operational-spend",
+      "categorySlug": "cluster-cost",
+      "categoryName": "Cluster Cost",
+      "tags": [],
+      "excerpt": "Cluster cost visibility turns scattered Kubernetes spend into measurable savings through rightsizing, autoscaling, and disciplined FinOps governance.",
+      "featuredImageUrl": "/assets/cpt/blog-how-cluster-cost-reduces-operational-spend.webp",
+      "updatedAt": "2026-12-07T11:30:05.525Z"
+    },
+    {
+      "id": "aaa84275-72c7-46c7-a2f1-226ab5dc2c83",
+      "title": "Cluster Cost vs Manual Workflows",
+      "slug": "cluster-cost-vs-manual-workflows",
+      "url": "/blog/cluster-cost-vs-manual-workflows",
+      "categorySlug": "cluster-cost",
+      "categoryName": "Cluster Cost",
+      "tags": [],
+      "excerpt": "A practical comparison of cluster cost vs manual workflows, showing where automation saves money and where spreadsheets still fall short.",
+      "featuredImageUrl": "/assets/cpt/blog-cluster-cost-vs-manual-workflows.webp",
+      "updatedAt": "2026-12-07T12:25:55.127Z"
+    },
+    {
+      "id": "65dca6cd-3aea-41e2-af9b-13154a35fb1e",
+      "title": "7 Mistakes Teams Make in Kubernetes FinOps",
+      "slug": "7-mistakes-teams-make-in-kubernetes-finops",
+      "url": "/blog/7-mistakes-teams-make-in-kubernetes-finops",
+      "categorySlug": "finops-guardrails",
+      "categoryName": "FinOps Guardrails",
+      "tags": [],
+      "excerpt": "Seven recurring Kubernetes FinOps mistakes inflate cloud bills, and each one is fixable with better visibility, rightsizing, and governance discipline.",
+      "featuredImageUrl": "/assets/cpt/blog-7-mistakes-teams-make-in-kubernetes-finops.webp",
+      "updatedAt": "2026-12-07T11:30:46.428Z"
+    },
+    {
+      "id": "345a3a3f-2951-4f00-ab97-c117c48ba09f",
+      "title": "What Drives Kubernetes FinOps ROI?",
+      "slug": "what-drives-kubernetes-finops-roi",
+      "url": "/blog/what-drives-kubernetes-finops-roi",
+      "categorySlug": "finops-guardrails",
+      "categoryName": "FinOps Guardrails",
+      "tags": [],
+      "excerpt": "Rightsizing, autoscaling, spot capacity, and governance determine how much of your Kubernetes spend converts into measurable FinOps returns.",
+      "featuredImageUrl": "/assets/cpt/blog-what-drives-kubernetes-finops-roi.webp",
+      "updatedAt": "2026-12-07T11:31:05.818Z"
+    },
+    {
+      "id": "640a7b1b-2048-476e-86a3-4e8a4bb674cc",
+      "title": "How to Audit Autoscaling?",
+      "slug": "how-to-audit-autoscaling",
+      "url": "/blog/how-to-audit-autoscaling",
+      "categorySlug": "autoscaling",
+      "categoryName": "Autoscaling",
+      "tags": [],
+      "excerpt": "A practical audit process for Kubernetes autoscaling that verifies policies, rightsizing decisions, and cloud spend controls across every cluster.",
+      "featuredImageUrl": "/assets/cpt/blog-how-to-audit-autoscaling.webp",
+      "updatedAt": "2026-12-07T12:25:49.279Z"
+    },
+    {
+      "id": "e6749b05-6b70-4953-9a83-b940627d9b69",
+      "title": "Architecture Patterns for Kubernetes FinOps",
+      "slug": "architecture-patterns-for-kubernetes-finops",
+      "url": "/blog/architecture-patterns-for-kubernetes-finops",
+      "categorySlug": "gpu-efficiency",
+      "categoryName": "GPU Efficiency",
+      "tags": [],
+      "excerpt": "Learn the core architecture patterns for Kubernetes FinOps that give platform teams accurate cost visibility, rightsizing, and spend governance.",
+      "featuredImageUrl": "/assets/cpt/blog-architecture-patterns-for-kubernetes-finops.webp",
+      "updatedAt": "2026-12-07T12:26:04.857Z"
+    },
+    {
+      "id": "41f74182-e5f0-49c2-8734-6cd82cabcc94",
+      "title": "Evaluating Kubernetes FinOps Tools",
+      "slug": "evaluating-kubernetes-finops-tools",
+      "url": "/blog/evaluating-kubernetes-finops-tools",
+      "categorySlug": "gpu-efficiency",
+      "categoryName": "GPU Efficiency",
+      "tags": [],
+      "excerpt": "A practical framework for evaluating kubernetes finops tools, covering cost visibility, rightsizing, autoscaling, GPU efficiency, and governance fit.",
+      "featuredImageUrl": "/assets/cpt/blog-evaluating-kubernetes-finops-tools.webp",
+      "updatedAt": "2026-12-07T11:30:57.188Z"
+    }
+  ]
+}

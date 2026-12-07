@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 9,
+  "assets": [
+    {
+      "slot": "home__hero__background",
+      "targetFile": "/assets/images/home__hero__background.webp",
+      "sourceFile": "website-images/home__hero__background.webp",
+      "sha256": "9c6e4e85a94188e257a313d679db303ddf75fa94676f5cc7c9f7dd25c545900e"
+    },
+    {
+      "slot": "home__product-grid__card-image-2",
+      "targetFile": "/assets/images/home__product-grid__card-image-2.webp",
+      "sourceFile": "website-images/home__product-grid__card-image-2.webp",
+      "sha256": "1a7007cf691db0a523590b9181d1c0b30264fa920dc1cf1df23bf4cd189f17a6"
+    },
+    {
+      "slot": "home__product-grid__card-image-3",
+      "targetFile": "/assets/images/home__product-grid__card-image-3.webp",
+      "sourceFile": "website-images/home__product-grid__card-image-3.webp",
+      "sha256": "30c6edf27a519083ed573116f462dc46625d18a1ca53d5cda108ee4cbddf563f"
+    },
+    {
+      "slot": "home__product-grid__card-image",
+      "targetFile": "/assets/images/home__product-grid__card-image.webp",
+      "sourceFile": "website-images/home__product-grid__card-image.webp",
+      "sha256": "328c2ce7496edb03f7aa4f6b81abac0fabf02ff06fc482fdbe25912d5a02d0d4"
+    },
+    {
+      "slot": "platform__features-2__product",
+      "targetFile": "/assets/images/platform__features-2__product.webp",
+      "sourceFile": "website-images/platform__features-2__product.webp",
+      "sha256": "14e7b91b0cc1989ca5c2ed8cd54915b6643e623c5454a747df291debe254f3fa"
+    },
+    {
+      "slot": "platform__features-3__product",
+      "targetFile": "/assets/images/platform__features-3__product.webp",
+      "sourceFile": "website-images/platform__features-3__product.webp",
+      "sha256": "31c7832ab86ec675913434e6d165ea2462daacbd453db3bcfa4124e6d4813424"
+    },
+    {
+      "slot": "platform__features-4__product",
+      "targetFile": "/assets/images/platform__features-4__product.webp",
+      "sourceFile": "website-images/platform__features-4__product.webp",
+      "sha256": "66b83ca4fdb8ed9d6ef0893b9239bb39ba252dc40a5394b7a374cedef536ec52"
+    },
+    {
+      "slot": "platform__features-5__product",
+      "targetFile": "/assets/images/platform__features-5__product.webp",
+      "sourceFile": "website-images/platform__features-5__product.webp",
+      "sha256": "e6c21302948a14604ef84da4f982dd89b5ca08265cb7823c40c992a738f5b879"
+    },
+    {
+      "slot": "solutions__hero__background",
+      "targetFile": "/assets/images/solutions__hero__background.webp",
+      "sourceFile": "website-images/solutions__hero__background.webp",
+      "sha256": "0b34d63ec5172ba0ce2d1ff53a55df6dce4a7708f61238fa0d237a1a97bb40ba"
+    }
+  ]
+}

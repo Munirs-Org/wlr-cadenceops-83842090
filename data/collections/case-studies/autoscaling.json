@@ -1,0 +1,281 @@
+{
+  "id": "016df22c-16d0-48fe-a4e6-e5b86ae087dc",
+  "title": "Autoscaling",
+  "slug": "autoscaling",
+  "primaryKeyword": "autoscaling",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Model Your Own Autoscaling Savings",
+      "buttonLink": "/contact?topic=Autoscaling",
+      "buttonText": "Book a Demo",
+      "description": "See how CadenceOps turns Kubernetes telemetry into policy-driven autoscaling and measurable FinOps outcomes for your platform team."
+    },
+    "faqs": [
+      {
+        "answer": "Policies are built from live per-pod telemetry rather than static thresholds. CadenceOps baselines actual demand curves per workload, then codifies HPAs and vertical scaling rules as guardrails that engineers review before automated enforcement begins.",
+        "question": "How does CadenceOps decide when a workload should autoscale?"
+      },
+      {
+        "answer": "Yes, with the right orchestration. CadenceOps schedules GPU jobs onto spot capacity with checkpoint-based fallback to on-demand nodes, so interruptions never cost training progress. In this case study, three always-on on-demand node pools were eliminated this way.",
+        "question": "Is it safe to run GPU workloads on spot instances?"
+      },
+      {
+        "answer": "The typical pattern is two weeks of baseline instrumentation followed by staged rollout. This customer saw a 38% compute spend reduction within 90 days, with zero SLA violations during the migration window.",
+        "question": "How quickly can a team see measurable cost savings?"
+      },
+      {
+        "answer": "No. CadenceOps layers FinOps governance and telemetry-driven policy on top of native Kubernetes autoscaling primitives, tuning your existing HPAs and cluster autoscaler rather than forcing a migration.",
+        "question": "Does CadenceOps replace our existing HPA and cluster autoscaler setup?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?topic=Autoscaling",
+      "ctaText": "Book a Demo",
+      "headline": "Autoscaling",
+      "subheadline": "How a platform engineering team cut Kubernetes compute spend by 38% in one quarter using CadenceOps workload autoscaling and rightsizing. Real telemetry, real savings, zero guesswork."
+    },
+    "phone": "+1 (415) 555-0194",
+    "slots": {
+      "internal_link_contact": "/contact",
+      "internal_link_case_studies": "/case-studies",
+      "internal_link_gpu_efficiency": "/case-studies/gpu-efficiency"
+    },
+    "excerpt": "How a platform engineering team cut Kubernetes compute spend by 38% in one quarter using CadenceOps workload autoscaling and rightsizing. Real telemetry, real s",
+    "process": {
+      "steps": [
+        {
+          "title": "Baseline & Instrument",
+          "stepNumber": 1,
+          "description": "Deploy telemetry agents, capture two weeks of per-workload utilization, and establish the cost and capacity baseline that all savings are measured against."
+        },
+        {
+          "title": "Rightsize & Recommend",
+          "stepNumber": 2,
+          "description": "Generate rightsizing recommendations and vertical autoscaling policies in recommendation-only mode, reviewed by platform engineers before enforcement."
+        },
+        {
+          "title": "Enforce & Govern",
+          "stepNumber": 3,
+          "description": "Activate traffic-aware HPAs, spot orchestration for GPU workloads, and namespace-level spend ceilings with continuous FinOps reporting and anomaly alerts."
+        }
+      ],
+      "headline": "How the Autoscaling Rollout Worked"
+    },
+    "features": [
+      {
+        "title": "Automated Kubernetes Cost Visibility",
+        "description": "Per-pod, per-namespace spend attribution streamed from live cluster telemetry, giving engineering and finance a shared source of truth for every scaling decision."
+      },
+      {
+        "title": "Policy-Driven Workload Autoscaling",
+        "description": "HPAs and vertical scaling guardrails codified against real demand curves, with recommendation-only rollout modes before any automated enforcement."
+      },
+      {
+        "title": "GPU & Spot Orchestration",
+        "description": "Batch and ML workloads scheduled onto spot capacity with checkpoint-based fallback, eliminating always-on on-demand node pools without risking job completion."
+      }
+    ],
+    "overview": [
+      "This case study examines how a mid-size SaaS engineering organization used CadenceOps to transform autoscaling from a blunt instrument into a precise cost-control lever. Facing inconsistent cluster utilization and unpredictable monthly cloud bills, the team deployed CadenceOps to instrument every workload, baseline real demand, and enforce policy-driven scaling across more than 400 production pods.",
+      "The methodology combined continuous Kubernetes cost visibility, container rightsizing recommendations derived from live telemetry, and automated horizontal and vertical autoscaling policies. GPU workloads were routed through spot and on-demand orchestration rules, allowing the team to balance performance SLAs against spend governance targets without manual intervention.",
+      "Within 90 days, the organization reduced idle capacity, eliminated over-provisioned node pools, and established FinOps governance dashboards that gave both engineering and finance a single source of truth. The measurable outcome: a 38% reduction in compute spend with no degradation in latency or availability objectives."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Idle allocated capacity at baseline",
+            "value": "42%"
+          },
+          {
+            "label": "Time since last HPA tuning",
+            "value": "6+ months"
+          }
+        ],
+        "bullets": [
+          "42% of allocated CPU and memory idle during business hours",
+          "No per-namespace or per-workload cost attribution",
+          "Batch GPU jobs forced peak-capacity node pools",
+          "Autoscaling policies untuned for over six months"
+        ],
+        "eyebrow": "Context & Baseline",
+        "heading": "Explore Autoscaling Challenges Before CadenceOps",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Before CadenceOps, the team ran static node pools sized for peak traffic, with autoscaling limited to a single cluster-level horizontal pod autoscaler tuned months earlier. Requests limits were set by developer intuition, so roughly 42% of allocated CPU and memory sat idle during normal operating hours, and costs spiked unpredictably during batch ML jobs.",
+          "The platform team lacked per-workload cost attribution, making it impossible to answer which services drove spend or whether scaling policies matched actual demand curves. Finance saw one blended cloud bill; engineering saw dashboards that didn't map to dollars. That gap blocked any credible FinOps governance program."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Pod sizing",
+              "Developer-set requests",
+              "Telemetry-driven rightsizing"
+            ],
+            [
+              "Scaling signals",
+              "Single static HPA",
+              "Traffic-aware multi-signal HPAs"
+            ],
+            [
+              "GPU capacity",
+              "Always-on on-demand",
+              "Spot-first orchestration"
+            ],
+            [
+              "Cost governance",
+              "Blended monthly bill",
+              "Namespace-level spend ceilings"
+            ]
+          ],
+          "headers": [
+            "Layer",
+            "Before",
+            "After CadenceOps"
+          ]
+        },
+        "bullets": [
+          "Per-pod telemetry agents across 400+ production pods",
+          "Vertical autoscaling rollout in recommendation-only mode first",
+          "Spot orchestration with checkpoint-based fallback for GPU jobs",
+          "Namespace-level spend ceilings enforced as code"
+        ],
+        "eyebrow": "Scope Execution",
+        "heading": "Autoscaling Architecture and Rightsizing Implementation",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "CadenceOps deployed lightweight telemetry agents across all clusters to capture per-pod utilization, request patterns, and scheduling events. From this data, the platform generated rightsizing recommendations that right-sized requests and limits per workload, then layered vertical pod autoscaling in recommendation-only mode before gradual enforcement.",
+          "Workload autoscaling policies were codified as guardrails: HPAs bound to real traffic signals, cluster autoscaler rules tied to rightsized pods, and GPU workloads scheduled onto spot instances with automatic checkpointing fallback. Every policy passed through CadenceOps FinOps governance review, so spend ceilings were enforced at the namespace level."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Compute spend reduction",
+            "value": "38%"
+          },
+          {
+            "label": "Idle capacity after rollout",
+            "value": "11%"
+          },
+          {
+            "label": "SLA violations during migration",
+            "value": "0"
+          }
+        ],
+        "bullets": [
+          "38% reduction in total compute spend in one quarter",
+          "Idle capacity cut from 42% to 11%",
+          "Three on-demand node pools eliminated via spot orchestration",
+          "Zero SLA violations across the rollout window"
+        ],
+        "eyebrow": "Quantified Results",
+        "heading": "Autoscaling Outcomes and Cost Visibility Deliverables",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Ninety days post-deployment, compute spend dropped 38% quarter over quarter. Idle allocated capacity fell from 42% to 11%, and node pool consolidation removed three always-on on-demand groups previously justified by GPU batch jobs now running on spot capacity.",
+          "Beyond savings, the team gained durable FinOps infrastructure: live per-workload cost attribution, automated anomaly alerts when scaling behavior deviated from baselines, and monthly governance reports that let engineering and finance review the same numbers. See our GPU efficiency work for a deeper dive at /case-studies/gpu-efficiency."
+        ]
+      },
+      {
+        "id": "criteria",
+        "bullets": [
+          "Recommendation-only mode de-risks automated enforcement",
+          "Policy-as-code ties scaling decisions to spend ceilings",
+          "Unified engineering and finance reporting from one dataset"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Why Platform Teams Choose CadenceOps for Autoscaling",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "The team evaluated candidates on three criteria: depth of Kubernetes-native telemetry, safety of automated scaling enforcement, and quality of cost attribution for FinOps reporting. CadenceOps won on the combination of recommendation-only rollout modes, policy-as-code governance, and GPU/spot orchestration that avoided risky single-step migrations.",
+          "For platform engineering leaders assessing autoscaling tooling, the lesson is that savings come from the feedback loop between visibility and enforcement, not from either alone. Browse more outcomes in our /case-studies library or talk to our team via /contact to model your own baseline."
+        ]
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/case-studies-autoscaling.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/case-studies-autoscaling.webp",
+  "seoMetadata": {
+    "h1": "Autoscaling",
+    "firstH2": "Explore Autoscaling",
+    "schemas": [
+      {
+        "url": "https://wlr-cadenceops-83842090.vercel.app/case-studies/autoscaling",
+        "name": "Autoscaling",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "CadenceOps",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (415) 555-0194"
+        },
+        "description": "Discover autoscaling with CadenceOps. Delivering dependable quality, expert service, and client options. Connect with our team online today.",
+        "serviceType": "autoscaling"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How does CadenceOps decide when a workload should autoscale?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Policies are built from live per-pod telemetry rather than static thresholds. CadenceOps baselines actual demand curves per workload, then codifies HPAs and vertical scaling rules as guardrails that engineers review before automated enforcement begins.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is it safe to run GPU workloads on spot instances?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes, with the right orchestration. CadenceOps schedules GPU jobs onto spot capacity with checkpoint-based fallback to on-demand nodes, so interruptions never cost training progress. In this case study, three always-on on-demand node pools were eliminated this way.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How quickly can a team see measurable cost savings?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The typical pattern is two weeks of baseline instrumentation followed by staged rollout. This customer saw a 38% compute spend reduction within 90 days, with zero SLA violations during the migration window.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Does CadenceOps replace our existing HPA and cluster autoscaler setup?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. CadenceOps layers FinOps governance and telemetry-driven policy on top of native Kubernetes autoscaling primitives, tuning your existing HPAs and cluster autoscaler rather than forcing a migration.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cadenceops-83842090.vercel.app",
+        "name": "CadenceOps",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (415) 555-0194",
+        "description": "Discover autoscaling with CadenceOps. Delivering dependable quality, expert service, and client options. Connect with our team online today."
+      }
+    ],
+    "metaTitle": "Autoscaling | CadenceOps Official Guide Overview | C...",
+    "keywordDensity": 2.07,
+    "primaryKeyword": "autoscaling",
+    "metaDescription": "Discover autoscaling with CadenceOps. Delivering dependable quality, expert service, and client options. Connect with our team online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-07T13:55:43.218Z"
+}
