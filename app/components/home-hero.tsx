@@ -1,8 +1,8 @@
 export default function HomeHero() {
   const stats = [
-    { value: "541", label: "waste recovered" },
+    { value: "541", label: "clusters audited" },
     { value: "3326", label: "waste recovered" },
-    { value: "$00k", label: "rightsizing actions" },
+    { value: "$84k", label: "monthly savings" },
     { value: "1.8K", label: "rightsizing actions" },
   ];
 

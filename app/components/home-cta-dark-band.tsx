@@ -3,139 +3,115 @@
 import { useState } from "react";
 import Link from "next/link";
 
-const providers = ["Amazon EKS", "Google GKE", "Azure AKS"];
+const providers = ["Amazon EKS", "Google GKE", "Microsoft AKS"];
 
 export default function HomeCtaDarkBand() {
   const [provider, setProvider] = useState("");
   const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<"idle" | "loading" | "error" | "success">("idle");
-  const [message, setMessage] = useState("");
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    if (!provider) {
-      setStatus("error");
-      setMessage("Please select your Kubernetes provider.");
-      return;
-    }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      setStatus("error");
-      setMessage("Please enter a valid work email address.");
-      return;
-    }
-    setStatus("loading");
-    setMessage("");
-    // Hand off to the global quote modal (wlr:open-quote contract).
-    const opener = document.querySelector<HTMLElement>("[data-open-quote-trigger]");
-    opener?.click();
-    setStatus("success");
-    setMessage("Audit request received. Our FinOps team will follow up within one business day.");
+  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    window.dispatchEvent(
+      new CustomEvent("wlr:open-quote", {
+        detail: {
+          mode: "quote",
+          ctaLabel: "Submit audit request",
+          provider,
+          email,
+        },
+      })
+    );
   }
 
   return (
     <section
       id="cta-audit-band"
-      aria-labelledby="cta-audit-heading"
-      className="wlr-bg-studio-glow w-full bg-[var(--color-neutral-dark)] py-20 md:py-28"
+      aria-labelledby="cta-audit-band-heading"
+      className="w-full bg-[#0f172a] py-20 text-white md:py-28"
     >
-      <div className="mx-auto max-w-7xl px-6 md:px-12">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-          <div>
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-slate-400">
-              Start here
-            </p>
-            <h2
-              id="cta-audit-heading"
-              className="mt-3 text-3xl font-semibold tracking-tight text-white md:text-4xl"
-            >
-              Run a free cluster audit
-            </h2>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-300">
-              Automated Kubernetes FinOps that rightsizes workloads, orchestrates GPU and spot
-              capacity, and governs spend across EKS, GKE, and AKS.
-            </p>
-            <p className="mt-6 text-sm text-slate-300">
-              Prefer to talk it through? Call{" "}
-              <a
-                href="tel:+14155550194"
-                className="font-medium text-white underline decoration-slate-500 underline-offset-4 hover:decoration-white"
-              >
-                +1 (415) 555-0194
-              </a>{" "}
-              or{" "}
-              <Link
-                href="/contact"
-                className="font-medium text-white underline decoration-slate-500 underline-offset-4 hover:decoration-white"
-              >
-                send a full inquiry
-              </Link>
-              .
-            </p>
-          </div>
-
-          <form
-            onSubmit={handleSubmit}
-            noValidate
-            className="rounded-xl border border-white/10 bg-white/5 p-6 md:p-8"
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 md:grid-cols-2 md:gap-16 md:px-12">
+        <div className="flex flex-col justify-center">
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-slate-300">
+            Start here
+          </p>
+          <h2
+            id="cta-audit-band-heading"
+            className="mt-3 text-3xl font-semibold tracking-tight text-white md:text-4xl"
           >
-            <div className="grid grid-cols-1 gap-4">
-              <div>
-                <label
-                  htmlFor="audit-provider"
-                  className="mb-1.5 block text-sm font-medium text-white"
-                >
-                  Kubernetes provider
-                </label>
-                <select
-                  id="audit-provider"
-                  name="provider"
-                  required
-                  value={provider}
-                  onChange={(e) => setProvider(e.target.value)}
-                  className="w-full rounded-lg border border-white/15 bg-[#0f172a] px-3 py-2.5 text-sm text-white focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:outline-none"
-                >
-                  <option value="" disabled>
-                    Select a provider
-                  </option>
-                  {providers.map((p) => (
-                    <option key={p} value={p}>
-                      {p}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <div>
-                <label htmlFor="audit-email" className="mb-1.5 block text-sm font-medium text-white">
-                  Work email
-                </label>
-                <input
-                  id="audit-email"
-                  name="email"
-                  type="email"
-                  required
-                  autoComplete="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="you@company.com"
-                  className="w-full rounded-lg border border-white/15 bg-[#0f172a] px-3 py-2.5 text-sm text-white placeholder:text-slate-500 focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:outline-none"
-                />
-              </div>
-              <button
-                type="submit"
-                data-open-quote-trigger="true"
-                disabled={status === "loading"}
-                aria-busy={status === "loading"}
-                className="mt-2 w-full rounded-lg bg-[var(--color-primary)] px-5 py-3 text-sm font-semibold text-[var(--color-accent-contrast)] transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f172a] focus-visible:outline-none disabled:opacity-60"
-              >
-                {status === "loading" ? "Submitting..." : "Submit audit request"}
-              </button>
-            </div>
-            <p aria-live="polite" className="mt-4 min-h-[1.25rem] text-sm text-neutral-200">
-              {status === "error" && <span className="text-red-300">{message}</span>}
-              {status === "success" && <span className="text-emerald-300">{message}</span>}
-            </p>
-          </form>
+            Run a free cluster audit
+          </h2>
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-300 md:text-base">
+            Automated Kubernetes FinOps that rightsizes workloads, orchestrates
+            GPU and spot capacity, and governs spend across EKS, GKE, and AKS.
+          </p>
+          <p className="mt-6 text-sm text-slate-300">
+            Prefer to talk it through? Call{" "}
+            <a
+              href="tel:+14155550194"
+              className="font-semibold text-white underline underline-offset-4 hover:text-blue-200"
+            >
+              +1 (415) 555-0194
+            </a>{" "}
+            or{" "}
+            <Link
+              href="/contact"
+              className="font-semibold text-white underline underline-offset-4 hover:text-blue-200"
+            >
+              send a full inquiry
+            </Link>
+            .
+          </p>
         </div>
+
+        <form
+          onSubmit={handleSubmit}
+          className="rounded-xl border border-white/10 bg-white/5 p-6 md:p-8"
+        >
+          <label
+            htmlFor="cta-provider"
+            className="block text-sm font-medium text-white"
+          >
+            Kubernetes provider
+          </label>
+          <select
+            id="cta-provider"
+            name="provider"
+            value={provider}
+            onChange={(e) => setProvider(e.target.value)}
+            className="mt-2 w-full rounded-lg border border-white/20 bg-[#1e293b] px-4 py-2.5 text-sm text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)]"
+          >
+            <option value="">Select a provider</option>
+            {providers.map((p) => (
+              <option key={p} value={p}>
+                {p}
+              </option>
+            ))}
+          </select>
+
+          <label
+            htmlFor="cta-email"
+            className="mt-5 block text-sm font-medium text-white"
+          >
+            Work email
+          </label>
+          <input
+            id="cta-email"
+            name="email"
+            type="email"
+            required
+            placeholder="you@company.com"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className="mt-2 w-full rounded-lg border border-white/20 bg-[#1e293b] px-4 py-2.5 text-sm text-white placeholder:text-slate-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)]"
+          />
+
+          <button
+            type="submit"
+            className="mt-2 w-full whitespace-nowrap rounded-lg bg-[#1d4ed8] px-6 py-3 text-sm font-semibold text-[var(--primary-foreground)] transition-colors hover:bg-[#1a45c2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            Submit audit request
+          </button>
+        </form>
       </div>
     </section>
   );
